@@ -21,8 +21,9 @@ const verifyToken = (req, res, next) => {
 // Dùng cho trường hợp lưu cookie dùm Frontend
 const verifyCookieToken = (req, res, next) => {
     const token = req.cookies.token;
+    console.log("Cookie token:", req);
     if (!token) {
-        // return res.redirect('/auth/signin');
+    //  return res.redirect('/auth/signin');
         return res.status(401).json({ message: 'No token provided' });
     }
     jwt.verify(token, process.env.JWT_SECRET, (err, customer) => {

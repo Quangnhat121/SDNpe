@@ -34,13 +34,13 @@ html
       h2.text-center.mb-4 Login
       if error
         .error= error
-      form(method="post", action="/auth/login") 
+      form(method="post", action="/auth/signin") 
         .mb-3
           label.form-label Username
-          input.form-control(name="us", required)
+          input.form-control(name="name", required)
         .mb-3
           label.form-label Password
-          input.form-control(type="password", name="pw", required)
+          input.form-control(type="password", name="key", required)
         button.btn.btn-primary.w-100(type="submit") Sign in
 
     // Bootstrap JS (optional, for components needing JS)
